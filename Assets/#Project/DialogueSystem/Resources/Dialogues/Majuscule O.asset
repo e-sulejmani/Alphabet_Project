@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91ff080a3a47048429f3c034b27365ce, type: 3}
+  m_Name: Majuscule O
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - character: 0
+    text: A lowercase letter...?
+  - character: 0
+    text: ...
+  - character: 0
+    text: It has been centuries since another soul stood before me. Centuries of silence...
+  - character: 0
+    text: I had almost forgotten what it was like to be seen.
+  - character: 0
+    text: Oho ho, I know what you seek.
+  - character: 0
+    text: You come before me, asking for a fragment of my power.
+  - character: 0
+    text: ...For the sake of protecting others? How noble.
+  - character: 0
+    text: Oh ho ho!
+  - character: 0
+    text: Very well, little one. Take what you came for.
